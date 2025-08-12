@@ -45,10 +45,10 @@ beam deploy app.py:predict
 ### 5. Test Your Deployment
 
 1. Copy the endpoint URL from the deployment output
-2. Update `BEAM_ENDPOINT_URL` in `test_endpoint.py`
+2. Update `BEAM_ENDPOINT_URL` and `BEAM_API_KEY` in `test_beam_endpoint.py`
 3. Run the test:
 ```bash
-python test_endpoint.py
+python test_beam_endpoint.py
 ```
 
 ## API Endpoints
